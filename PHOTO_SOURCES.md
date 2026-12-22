@@ -16,7 +16,7 @@ are used only as the small archive figure on four project pages (Wigwe Universit
 Port Harcourt / Obio-Akpor p. 40, Hawal Inter-Basin Water Transfer p. 45).
 
 ## Portraits
-The leadership cards show initials and "Portrait to come". Add real portraits when available.
+The three WebP portraits in `public/images/leadership` were supplied for the website in December 2026. In display order: Engr. Adesoji Adeyemi (black suit and patterned tie), Engr. Oluwasesan Adeyemo (seated in a blue suit) and Engr. Olanrewaju Abdulazeez Temitope (navy blazer, glasses). The last portrait is AI-assisted. The cards, homepage dialogs and profile pages use the same original files, with framing controlled by CSS.
 
 ## Hero video
 The hero still supports video. Put MP4 files in `public/videos/hero` using the names in
