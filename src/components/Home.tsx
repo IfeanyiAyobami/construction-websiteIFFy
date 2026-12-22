@@ -17,8 +17,8 @@ const funders = ['World Bank', 'European Union', 'AFD', 'AfDB', 'USAID', 'Federa
 
 const stats = [
   { value: 1972, from: 1940, suffix: '', label: 'Year our practice began' },
-  { value: 60, from: 0, suffix: '+', label: 'Major assignments delivered' },
-  { value: 16, from: 0, suffix: '', unit: 'states + FCT', label: 'Where we have worked in Nigeria' },
+  { value: copy.trackRecord.projects, from: 0, suffix: '+', label: 'Projects delivered' },
+  { value: copy.trackRecord.states, from: 0, suffix: '+', label: 'States where we’ve worked in Nigeria' },
   { value: 70, from: 0, suffix: '', label: 'Staff, some 50 of them professional and technical' },
 ];
 
@@ -218,7 +218,7 @@ export function TeamCards({overlay=false}:{overlay?:boolean}) {
             if(e.button!==0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
             e.preventDefault();open(i,e.currentTarget);
           } : undefined}>
-          <span className="k-team-photo">
+          <span className="k-team-photo" data-portrait={l.slug}>
             {l.photo ? <img src={l.photo} alt="" loading="lazy" /> : <b aria-hidden="true">{l.initials}</b>}
             <span className="k-team-arrow"><ArrowUpRight aria-hidden="true" /></span>
           </span>
@@ -317,7 +317,7 @@ export default function Home() {
             {stats.map((s) => (
               <article className="k-stat" key={s.label}>
                 <i className="k-rule" data-line />
-                <p className="k-stat-num"><span data-count={s.value} data-from={s.from}>{s.value}</span>{s.suffix}{s.unit && <small>{s.unit}</small>}</p>
+                <p className="k-stat-num"><span><span data-count={s.value} data-from={s.from}>{s.value}</span>{s.suffix}</span></p>
                 <p className="k-stat-label" data-fade>{s.label}</p>
               </article>
             ))}

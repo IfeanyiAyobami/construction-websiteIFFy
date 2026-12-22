@@ -1,4 +1,8 @@
 {
+  "trackRecord": {
+    "projects": 80,
+    "states": 25
+  },
   "home": [
     "Hero",
     "Eyebrow: Engineers & Consultants · Since 1972",
@@ -8,17 +12,6 @@
     "Secondary button: See our work",
     "Trust bar",
     "Trusted on projects funded by the World Bank, the European Union, AFD, AfDB, USAID and the Federal Government of Nigeria.",
-    "Stats strip",
-    "Figure",
-    "Label",
-    "1972",
-    "Year our practice began",
-    "60+",
-    "Major assignments delivered",
-    "16 states + FCT",
-    "Where we have worked in Nigeria",
-    "70",
-    "Staff, some 50 of them professional and technical",
     "Introduction",
     "Heading: Five decades of getting difficult projects built.",
     "Konsadem Associates Limited is one of Nigeria's leading indigenous engineering consultancies. We began in Ibadan in 1972 and have spent every year since on the work that keeps cities and farms running: water supply, sanitation, dams, irrigation, roads, drainage, structures and waste management.",
@@ -82,10 +75,9 @@
     "Accountability. We own our deliverables, our deadlines and our results.",
     "Leadership",
     "Heading: Led by engineers who have done the work.",
-    "Engr. B. O. Adeyemi, Chairman. B.Sc, Dip. Sanitary Engineering, FICE, FNSE, MACEN, COREN. Founding senior partner of the practice in 1972 and Chairman of the Board.",
     "Engr. Adesoji Adeyemi, Managing Director and CEO. A civil engineering graduate of the University of Lagos (1989) with a Master's in Water Resources Engineering from Loughborough University, UK (1996). Over 30 years in consultancy, construction supervision, water resources, dams, irrigation, highways and WASH. He has led projects with the World Bank, EU, AfDB, AFD, USAID and DFID, and served as Institutional and Policy Expert on the EU's Niger Delta Support Programme.",
     "Engr. Sesan Adeyemo, Director. Bachelor's and Master's degrees in Civil Engineering from the University of Ibadan and an Executive Master's in Project Management from the Project Management College, UK. Over 20 years across water supply, sanitation, structures, procurement, contract management and supervision.",
-    "Engr. Abdulazeez Olanrewaju, Director. A civil engineering graduate of Ahmadu Bello University, Zaria, with a Master's from the University of Ibadan. Over 18 years in water resources, water supply and sanitation, including the Wigwe University sewer network and WASH design across Borno, Adamawa and Yobe States.",
+    "Engr. Olanrewaju Abdulazeez Temitope, Director. A civil engineering graduate of Ahmadu Bello University, Zaria, with a Master's from the University of Ibadan. Over 18 years in water resources, water supply and sanitation, including the Wigwe University sewer network and WASH design across Borno, Adamawa and Yobe States.",
     "Tools and technology",
     "Our engineers work with AutoCAD, CivilCAD and WaterCAD for design, and with HEC-HMS, SWAT, MIKE HYDRO and WEAP for hydrological and climate modelling. In the field we use GPS, total stations and a down-the-hole CCTV camera for borehole inspection."
   ],
@@ -183,7 +175,7 @@
     {
       "title": "Wigwe University sewerage system",
       "category": "Water and sanitation",
-      "detail": "Herbert O. Wigwe Foundation · Rivers State · 2023 to date. Detailed design and supervision of a 20 km piped sewer network, then construction of the sewerage and a 2,400 m³/day wastewater treatment plant for the take-off and permanent campuses."
+      "detail": "Herbert O. Wigwe Foundation · Rivers State · 2023 to December 2024. Detailed design and supervision of a 20 km piped sewer network, then construction of the sewerage and a 2,400 m³/day wastewater treatment plant for the take-off and permanent campuses."
     },
     {
       "title": "Segilola Gold Project water systems",

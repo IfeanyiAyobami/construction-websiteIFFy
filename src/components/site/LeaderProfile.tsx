@@ -9,7 +9,7 @@ export default function LeaderProfile({member,index,titleId,close,overlay=false}
   const Heading=overlay?'h2':'h1';
   return (
     <article className="k-profile-panel" aria-labelledby={titleId}>
-      <div className="k-profile-portrait">
+      <div className="k-profile-portrait" data-portrait={member.slug}>
         {member.photo ? <img src={member.photo} alt={member.name} /> : <span aria-hidden="true">{member.initials}</span>}
       </div>
       <div className="k-profile-content">

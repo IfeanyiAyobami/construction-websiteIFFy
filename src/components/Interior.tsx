@@ -171,7 +171,7 @@ function Projects() {
       <div className="k-wrap">
         <header className="k-portfolio-head">
           <h1>Projects</h1>
-          <p>A selection from more than 60 assignments for federal and state governments, development partners, universities and private clients.</p>
+          <p>We’ve delivered over {copy.trackRecord.projects} projects across more than {copy.trackRecord.states} states in Nigeria. Explore a selection of our work for governments, development partners, universities and private clients.</p>
         </header>
         <div className="k-portfolio-filters" role="group" aria-label="Filter projects by sector">
           {categories.map(c => <button key={c} type="button" aria-pressed={filter === c} onClick={() => setFilter(c)}>{c}</button>)}
