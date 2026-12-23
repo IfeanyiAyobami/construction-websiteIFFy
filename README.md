@@ -89,4 +89,4 @@ Motion is opt-in through data attributes (`data-split`, `data-fill`, `data-fade`
 
 Removed: the Three.js scene and the `three` dependency, the old header and motion hook, and the luxury-house hero posters.
 
-Before launch: confirm picture rights, add leadership portraits, replace the sample testimonials, and review the fit-check questions in `Home.tsx`.
+Before launch: confirm picture rights, replace the sample testimonials, and review the fit-check questions in `Home.tsx`.

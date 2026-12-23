@@ -43,5 +43,5 @@ Included
 Client logos
 The "Clients & Partners" page is logos only
 Client names taken from the project lists
-The stats strip on the Home page (60+ projects, 16 states and the FCT) is counted from the brochure's 64-row reference sheet. The client should confirm both numbers.
+The client confirmed over 80 projects delivered and work in over 25 states. The Wigwe University sewerage project ran from 2023 to December 2024.
 Three names are spelled differently here than in the source files, on the assumption the files contain typos: Ewohimi (files also say "Ewohini"), Dar Al-Handasah (files say "Dar Al Hadassah") and Segilola Resources Operating Limited (files say "Segilola Operating Resources Limited", but abbreviate it SROL). The client should confirm all three.

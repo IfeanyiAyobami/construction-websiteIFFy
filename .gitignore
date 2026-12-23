@@ -9,3 +9,5 @@ node_modules/
 
 private-documents/
 tsconfig.tsbuildinfo
+
+public/workspace-assets/pdf.worker.min.mjs

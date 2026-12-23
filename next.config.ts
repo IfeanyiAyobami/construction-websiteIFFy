@@ -1,3 +1,7 @@
+import {copyFileSync,mkdirSync} from 'node:fs';
+// Keep the browser worker exactly aligned with the installed PDF.js client.
+mkdirSync('public/workspace-assets',{recursive:true});
+copyFileSync('node_modules/pdfjs-dist/build/pdf.worker.min.mjs','public/workspace-assets/pdf.worker.min.mjs');
 import type { NextConfig } from 'next';
 const nextConfig: NextConfig = {
   reactStrictMode: true,
